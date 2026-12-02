@@ -82,7 +82,7 @@ python tools/raw2png.py camdump.raw --planes --range 64 400
 
 ## Deployment
 
-- [Install a telnet server on the phone](https://github.com/fredericGette/wp81documentation/tree/main/telnetOverUsb#readme), in order to run the application.
+- [Install an SSH server on the phone](https://github.com/fredericGette/wp81sshd), in order to run the application.
 - Manually copy the executable from the root of this repository to the shared folder of the phone.
 > [!NOTE]
 > When you connect your phone with a USB cable, this folder is visible in the Explorer of your computer. And in the phone, this folder is mounted in `C:\Data\USERS\Public\Documents`
